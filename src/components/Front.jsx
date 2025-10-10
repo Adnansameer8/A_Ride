@@ -44,7 +44,7 @@ const Front = () => {
         <div>
         <Services />
         {/* <ServicesFront/> */}
-        <h2 className='text-center text-red-700'>⚠️ ⚠️ Guys this project is under process if u find any issues dont be panic i am there for you</h2>
+        <h2 className='text-center text-red-700'>⚠️⚠️⚠️ Guys this project is under process if u find any issues dont be panic i am there for you ⚠️⚠️⚠️</h2>
       </div>
 
       {/* Footer */}
